@@ -59,7 +59,7 @@
 <br />  
 
 # Let's Connect: <img src="https://github.com/YanivWein24/Portfolio/assets/97472180/6b7340f4-1e20-43bd-81e7-2a27f1da79a4" width="80">
-[<img align="left" alt="Yaniv Weinshtein | LinkedIn" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/LinkedIn_icon_circle.svg/2048px-LinkedIn_icon_circle.svg.png" />](https://www.linkedin.com/in/yaniv-weinshtein/)
+[<img align="left" alt="Yaniv Weinshtein | LinkedIn" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/3840px-LinkedIn_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" />](https://www.linkedin.com/in/yaniv-weinshtein/)
 [<img align="left" alt="Portfolio" width="50px" src="https://cdn1.iconfinder.com/data/icons/social-messaging-ui-color-shapes/128/world-circle-blue-512.png" />](https://yaniv-weinshtein.com)
 [<img align="left" alt="Yaniv Weinshtein | Gmail" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Gmail_2020.png" />](mailto:yanivwein22@gmail.com)
 <br />
